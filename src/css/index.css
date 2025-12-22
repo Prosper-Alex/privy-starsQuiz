@@ -78,12 +78,13 @@ body {
   transition: all 0.4s ease;
 }
 
-.glass-box:hover {
+.glass-box:hover 
   box-shadow: var(--ultra-shadow-strong);
   transform: translateY(-3px) scale(1.02);
 }
 
 .gradient-text {
+
   background-image: var(--ultra-gradient-1);
   background-clip: text;
   -webkit-background-clip: text;
@@ -91,6 +92,7 @@ body {
 }
 
 .btn-gradient {
+
   background-image: var(--ultra-gradient-2);
   border: none;
   color: white !important;
@@ -99,12 +101,14 @@ body {
 }
 
 .btn-gradient:hover {
+
   background-image: var(--ultra-gradient-3);
   transform: translateY(-2px) scale(1.03);
   box-shadow: 0 6px 30px rgba(79, 172, 254, 0.35);
 }
 
 .border-glow {
+
   border: 1px solid transparent;
   background-image: var(--ultra-gradient-1);
   background-origin: border-box;
